@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<projectDescription>
+	<name>tourplan</name>
+	<comment></comment>
+	<projects>
+	</projects>
+	<buildSpec>
+		<buildCommand>
+			<name>org.eclipse.jdt.core.javabuilder</name>
+			<arguments>
+			</arguments>
+		</buildCommand>
+	</buildSpec>
+	<natures>
+		<nature>org.eclipse.jdt.core.javanature</nature>
+	</natures>
+	<linkedResources>
+		<link>
+			<name>resources/data/destination.csv</name>
+			<type>1</type>
+			<location>C:/Users/ankit/OneDrive/resource data/destination.csv</location>
+		</link>
+		<link>
+			<name>resources/data/hotels.csv</name>
+			<type>1</type>
+			<location>C:/Users/ankit/OneDrive/resource data/hotels.csv</location>
+		</link>
+		<link>
+			<name>resources/data/routes.csv</name>
+			<type>1</type>
+			<location>C:/Users/ankit/OneDrive/resource data/routes.csv</location>
+		</link>
+	</linkedResources>
+</projectDescription>
